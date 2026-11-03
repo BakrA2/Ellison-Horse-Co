@@ -6,36 +6,40 @@ const experiences = [
     id: 'riding',
     title: 'Horseback Riding',
     description: "Scenic guided rides through Dallas's breathtaking landscapes.",
-    image: '/images/horseback-riding.png',
-    alt: 'A woman in a cowboy hat on horseback looking out at a prairie sunset',
+    image: '/images/horseback-riding.jpg',
+    alt: 'A rider on a white horse kicking up dust in a dirt arena',
+    position: 'object-[75%_center]',
   },
   {
     id: 'wine-rides',
     title: 'Wine Rides',
     description: 'A scenic ride, followed by a relaxed wine moment after dismount. (Never while riding.)',
-    image: '/images/wine-rides.png',
-    alt: 'Two friends in cowboy hats toasting red wine at a barrel table at sunset',
+    image: '/images/wine-rides.jpg',
+    alt: 'A cowboy in a navy western shirt standing beside a white horse at the ranch fence',
+    position: 'object-[30%_center]',
   },
   {
     id: 'photo-shoots',
     title: 'Photo Shoots',
     description: 'Professional photo shoots in a stunning natural setting.',
-    image: '/images/photo-shoots.png',
-    alt: 'A woman in a flowing wine-red gown posing beside a horse in a golden field',
+    image: '/images/photo-shoots.jpg',
+    alt: 'Portrait of a cowboy in a black hat and black western shirt with aviators clipped to his pocket',
+    position: 'object-center',
   },
   {
     id: 'creators',
     title: 'Creator Experiences',
     description: 'Unique experiences for creators, brands, and storytellers.',
-    image: '/images/creators.png',
-    alt: 'A camera operator filming a rider on horseback at golden hour',
+    image: '/images/creators.jpg',
+    alt: 'A cowboy walking past a saddled white horse in dappled sunlight',
+    position: 'object-[15%_center]',
   },
 ]
 
 export function Experiences() {
   return (
     <section id="experiences" className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
-      <div className="flex items-center gap-4 text-primary" aria-hidden="true">
+      <div className="flex items-center gap-4 text-accent" aria-hidden="true">
         <span className="h-px flex-1 bg-border" />
         <Sparkle className="size-4 fill-current" />
         <span className="h-px flex-1 bg-border" />
@@ -66,14 +70,14 @@ export function Experiences() {
                   alt={exp.alt}
                   fill
                   sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  className={`object-cover ${exp.position} transition-transform duration-700 group-hover:scale-105`}
                 />
               </div>
               <div className="flex flex-1 flex-col p-6">
                 <div className="flex items-center justify-between gap-3">
                   <h3 className="text-sm font-medium uppercase tracking-[0.2em]">{exp.title}</h3>
                   <ArrowRight
-                    className="size-4 shrink-0 text-primary transition-transform group-hover:translate-x-1"
+                    className="size-4 shrink-0 text-accent transition-transform group-hover:translate-x-1"
                     aria-hidden="true"
                   />
                 </div>

@@ -35,25 +35,25 @@ export function BookingCta() {
 
 export function SiteFooter() {
   return (
-    <footer className="bg-[#2a1a14] text-[#f5ebd0]">
+    <footer className="bg-[#050505] text-[#f5f0e6]">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-3 md:items-center md:px-8">
         <Logo className="md:items-start" />
-        <ul className="flex flex-col gap-3 text-sm text-[#f5ebd0]/80">
+        <ul className="flex flex-col gap-3 text-sm text-[#f5f0e6]/80">
           <li className="flex items-center gap-3">
             <MapPin className="size-4" aria-hidden="true" /> Dallas, Texas
           </li>
           <li>
-            <a href="tel:+12145550123" className="flex items-center gap-3 hover:text-[#f5ebd0]">
+            <a href="tel:+12145550123" className="flex items-center gap-3 hover:text-[#f5f0e6]">
               <Phone className="size-4" aria-hidden="true" /> (214) 555-0123
             </a>
           </li>
           <li>
-            <a href="mailto:hello@ellisonhorse.co" className="flex items-center gap-3 hover:text-[#f5ebd0]">
+            <a href="mailto:hello@ellisonhorse.co" className="flex items-center gap-3 hover:text-[#f5f0e6]">
               <Mail className="size-4" aria-hidden="true" /> hello@ellisonhorse.co
             </a>
           </li>
         </ul>
-        <p className="text-xs uppercase tracking-[0.2em] text-[#f5ebd0]/60 md:text-right">
+        <p className="text-xs uppercase tracking-[0.2em] text-[#f5f0e6]/60 md:text-right">
           &copy; {new Date().getFullYear()} Ellison Horse Co.
         </p>
       </div>

@@ -28,7 +28,7 @@ export function SiteHeader() {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className="text-xs font-medium uppercase tracking-[0.2em] text-foreground/80 transition-colors hover:text-primary"
+                  className="text-xs font-medium uppercase tracking-[0.2em] text-foreground/80 transition-colors hover:text-accent"
                 >
                   {link.label}
                 </a>
@@ -65,7 +65,7 @@ export function SiteHeader() {
                 <a
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="block py-3 text-sm font-medium uppercase tracking-[0.2em] text-foreground/80 hover:text-primary"
+                  className="block py-3 text-sm font-medium uppercase tracking-[0.2em] text-foreground/80 hover:text-accent"
                 >
                   {link.label}
                 </a>
