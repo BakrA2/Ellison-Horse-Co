@@ -1,7 +1,7 @@
 const stats = [
-  { value: 'Minutes', label: 'from downtown Dallas' },
-  { value: 'All levels', label: 'first-timers welcome' },
-  { value: 'Golden hour', label: 'sunset rides available' },
+  { value: 'All levels', label: 'beginner to experienced' },
+  { value: 'Weekly', label: 'or biweekly sessions' },
+  { value: 'Arena', label: '& open pasture' },
 ]
 
 export function TheBreak() {
@@ -20,8 +20,8 @@ export function TheBreak() {
         <div>
           <p className="text-lg leading-relaxed text-background/85">
             No screens. No schedule. Just wide Texas sky, the warmth of a horse beneath you, and the
-            people you came with. Every Ellison ride is guided, unhurried, and designed to help you
-            slow down and actually feel the moment.
+            people you came with. Every Ellison session is guided, unhurried, and designed to help you
+            grow as a rider while you slow down and actually feel the moment.
           </p>
           <dl className="mt-10 grid grid-cols-3 gap-6 border-t border-background/20 pt-8">
             {stats.map((stat) => (
