@@ -38,12 +38,12 @@ const experiences = [
     description: 'Activations and marketing projects for creators, influencers, and brands.',
     from: 'Custom quote',
     href: '#creators-pricing',
-    image: '/images/content-creation.jpg',
+    image: '/images/IMG_0870.jpg',
     alt: 'A cowboy walking past a saddled white horse in dappled sunlight',
     position: 'object-[15%_center]',
   },
 ]
-//IMG_0870.jpg
+
 export function Experiences() {
   return (
     <section id="experiences" className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
