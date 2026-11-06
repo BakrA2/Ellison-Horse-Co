@@ -52,6 +52,26 @@ export function SiteFooter() {
               <Mail className="size-4" aria-hidden="true" /> hello@ellisonhorse.co
             </a>
           </li>
+          <li>
+            <a
+              href="https://www.instagram.com/imariellison/"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-[#f5f0e6]"
+            >
+              Instagram: @imariellison
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.tiktok.com/@cowboyimaricristian"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-[#f5f0e6]"
+            >
+              TikTok: @cowboyimaricristian
+            </a>
+          </li>
         </ul>
         <p className="text-xs uppercase tracking-[0.2em] text-[#f5f0e6]/60 md:text-right">
           &copy; {new Date().getFullYear()} Ellison Horse Co.
