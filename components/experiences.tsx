@@ -3,33 +3,41 @@ import { ArrowRight, Sparkle } from 'lucide-react'
 
 const experiences = [
   {
-    id: 'riding',
-    title: 'Horseback Riding',
-    description: "Scenic guided rides through Dallas's breathtaking landscapes.",
+    id: 'memberships',
+    title: 'Riding Memberships',
+    description: 'Learn and ride weekly or biweekly, in the arena or pasture. Beginners to experienced.',
+    from: 'From $200',
+    href: '#memberships-pricing',
     image: '/images/horseback-riding.jpg',
     alt: 'A rider on a white horse kicking up dust in a dirt arena',
     position: 'object-[75%_center]',
   },
   {
-    id: 'wine-rides',
-    title: 'Wine Rides',
-    description: 'A scenic ride, followed by a relaxed wine moment after dismount. (Never while riding.)',
+    id: 'lessons',
+    title: 'Riding Lessons',
+    description: 'A single guided session to try riding or sharpen your skills.',
+    from: '$110 / session',
+    href: '#lessons-pricing',
     image: '/images/wine-rides.jpg',
     alt: 'A cowboy in a navy western shirt standing beside a white horse at the ranch fence',
     position: 'object-[30%_center]',
   },
   {
     id: 'photo-shoots',
-    title: 'Photo Shoots',
-    description: 'Professional photo shoots in a stunning natural setting.',
+    title: 'Ranch Photo Shoots',
+    description: 'Cowboy and cowgirl portraits. We provide the saddle, horses, and space.',
+    from: 'From $350',
+    href: '#photo-pricing',
     image: '/images/photo-shoots.jpg',
     alt: 'Portrait of a cowboy in a black hat and black western shirt with aviators clipped to his pocket',
     position: 'object-center',
   },
   {
     id: 'creators',
-    title: 'Creator Experiences',
-    description: 'Unique experiences for creators, brands, and storytellers.',
+    title: 'Content Creation',
+    description: 'Activations and marketing projects for creators, influencers, and brands.',
+    from: 'Custom quote',
+    href: '#creators-pricing',
     image: '/images/creators.jpg',
     alt: 'A cowboy walking past a saddled white horse in dappled sunlight',
     position: 'object-[15%_center]',
@@ -51,9 +59,9 @@ export function Experiences() {
           Choose your experience
         </h2>
         <ul className="flex gap-4 text-[0.65rem] uppercase tracking-[0.3em] text-muted-foreground md:absolute md:right-0 md:top-1/2 md:flex-col md:gap-1 md:text-left">
-          <li>Nature</li>
-          <li>People</li>
-          <li>Extraordinary Moments</li>
+          <li>Learn</li>
+          <li>Ride</li>
+          <li>Create</li>
         </ul>
       </div>
 
@@ -61,7 +69,7 @@ export function Experiences() {
         {experiences.map((exp) => (
           <li key={exp.id} id={exp.id} className="scroll-mt-24">
             <a
-              href="#book"
+              href={exp.href}
               className="group flex h-full flex-col border border-border bg-card transition-shadow hover:shadow-lg"
             >
               <div className="relative aspect-[4/5] overflow-hidden">
@@ -82,7 +90,7 @@ export function Experiences() {
                   />
                 </div>
                 <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{exp.description}</p>
-                <span aria-hidden="true" className="mt-auto block h-px w-10 bg-foreground/40 pt-px" />
+                <p className="mt-auto pt-6 font-serif text-lg italic text-primary">{exp.from}</p>
               </div>
             </a>
           </li>

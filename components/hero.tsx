@@ -33,8 +33,8 @@ export function Hero() {
             The break from life you need.
           </p>
           <p className="mt-6 max-w-md text-base leading-relaxed text-[#f5f0e6]/85">
-            Horseback riding, wine rides, photo shoots, and creator experiences in Dallas. Trade the
-            traffic and the inbox for open fields, golden light, and the steady rhythm of a horse.
+            Riding memberships, lessons, ranch-style photo shoots, and content creation in Dallas. Trade
+            the traffic and the inbox for the arena, open pasture, and the steady rhythm of a horse.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
@@ -46,10 +46,10 @@ export function Hero() {
               <ArrowRight className="size-4" aria-hidden="true" />
             </a>
             <a
-              href="#book"
+              href="#pricing"
               className="inline-flex items-center gap-3 border border-[#f5f0e6]/60 px-7 py-4 text-xs font-medium uppercase tracking-[0.25em] text-[#f5f0e6] transition-colors hover:bg-[#f5f0e6] hover:text-primary"
             >
-              Book Your Ride
+              View Pricing
             </a>
           </div>
         </div>

@@ -5,11 +5,11 @@ import { Menu, X } from 'lucide-react'
 import { Logo } from '@/components/logo'
 
 const navLinks = [
-  { label: 'Riding', href: '#riding' },
-  { label: 'Wine Rides', href: '#wine-rides' },
+  { label: 'Memberships', href: '#memberships' },
+  { label: 'Lessons', href: '#lessons' },
   { label: 'Photo Shoots', href: '#photo-shoots' },
   { label: 'Creators', href: '#creators' },
-  { label: 'Kids', href: '#kids' },
+  { label: 'Pricing', href: '#pricing' },
 ]
 
 export function SiteHeader() {

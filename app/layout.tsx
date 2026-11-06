@@ -12,7 +12,7 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: 'Ellison Horse Co. | Dallas Horse Riding — The Break From Life You Need',
   description:
-    'Guided horseback riding, wine rides, photo shoots, creator experiences, and kids riding in Dallas, Texas. Ride beyond the ordinary with Ellison Horse Co.',
+    'Horse riding memberships, lessons, ranch-style cowboy and cowgirl photo shoots, and content creation in Dallas, Texas. Ride beyond the ordinary with Ellison Horse Co.',
   generator: 'v0.app',
   icons: {
     icon: [
