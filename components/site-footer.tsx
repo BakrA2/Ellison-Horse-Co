@@ -10,8 +10,8 @@ export function BookingCta() {
           Ride beyond the ordinary.
         </h2>
         <p className="mt-6 max-w-xl leading-relaxed text-muted-foreground">
-          Tell us which experience you&apos;re dreaming of, your group size, and a preferred date. We&apos;ll
-          take care of the horses, the trail, and everything in between.
+          Tell us whether you&apos;re after a membership, a lesson, a photo shoot, or a creator project,
+          plus a preferred date. We&apos;ll take care of the horses, the tack, and everything in between.
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-4">
           <a
