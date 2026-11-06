@@ -38,7 +38,7 @@ const experiences = [
     description: 'Activations and marketing projects for creators, influencers, and brands.',
     from: 'Custom quote',
     href: '#creators-pricing',
-    image: '/images/photo-shoots.jpg',
+    image: '/images/content-creation.jpg',
     alt: 'A cowboy walking past a saddled white horse in dappled sunlight',
     position: 'object-[15%_center]',
   },
