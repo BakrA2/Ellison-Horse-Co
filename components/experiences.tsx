@@ -30,7 +30,7 @@ const experiences = [
     id: 'creators',
     title: 'Creator Experiences',
     description: 'Unique experiences for creators, brands, and storytellers.',
-    image: '/images/creators.jpg',
+    image: '/images/IMG_0879.jpg',
     alt: 'A cowboy walking past a saddled white horse in dappled sunlight',
     position: 'object-[15%_center]',
   },
