@@ -2,24 +2,30 @@ import { ArrowRight, Check, Sparkle } from 'lucide-react'
 
 const memberships = [
   {
-    name: '2-Session',
+    name: 'Saddle Up',
+    sessions: 2,
     price: 200,
     perSession: 100,
     note: 'A low-commitment start',
+    href: 'https://buy.stripe.com/7sYaEX5Y72hl3uDcbYc3m02',
     featured: false,
   },
   {
-    name: '5-Session',
+    name: 'Ranch Hand',
+    sessions: 5,
     price: 450,
     perSession: 90,
     note: 'Build a steady rhythm',
+    href: 'https://buy.stripe.com/7sY8wP0DN2hl6GP8ZMc3m03',
     featured: false,
   },
   {
-    name: '10-Session',
+    name: 'Ranch Regular',
+    sessions: 10,
     price: 850,
     perSession: 85,
     note: 'Best value for committed riders',
+    href: 'https://buy.stripe.com/4gMdR93PZbRV4yH1xkc3m04',
     featured: true,
   },
 ]
@@ -100,7 +106,10 @@ export function Pricing() {
                     Best Value
                   </span>
                 )}
-                <p className="text-xs font-medium uppercase tracking-[0.25em]">{plan.name} Membership</p>
+                <p className="text-xs font-medium uppercase tracking-[0.25em]">{plan.name}</p>
+                <p className={`mt-2 text-sm ${plan.featured ? 'text-background/70' : 'text-muted-foreground'}`}>
+                  {plan.sessions}-session membership
+                </p>
                 <p className="mt-6 font-serif text-5xl tracking-tight">{formatPrice(plan.price)}</p>
                 <p
                   className={`mt-2 text-xs uppercase tracking-[0.2em] ${
@@ -117,7 +126,10 @@ export function Pricing() {
                   {plan.note}
                 </p>
                 <a
-                  href="#book"
+                  href={plan.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Join ${plan.name} — ${formatPrice(plan.price)} (opens Stripe in a new tab)`}
                   className={`mt-8 inline-flex items-center justify-between gap-3 px-6 py-4 text-xs font-medium uppercase tracking-[0.25em] transition-opacity hover:opacity-90 ${
                     plan.featured
                       ? 'bg-primary text-primary-foreground'
@@ -152,12 +164,22 @@ export function Pricing() {
             <dl className="mt-8 divide-y divide-border">
               <div className="flex items-baseline justify-between gap-6 py-5">
                 <dt>
-                  <span className="block text-sm font-medium uppercase tracking-[0.2em]">Single Session</span>
+                  <span className="block text-sm font-medium uppercase tracking-[0.2em]">First Ride</span>
                   <span className="mt-1 block text-sm text-muted-foreground">One-on-one guided lesson</span>
                 </dt>
                 <dd className="font-serif text-3xl">{formatPrice(110)}</dd>
               </div>
             </dl>
+            <a
+              href="https://buy.stripe.com/cNidR92LVcVZfdl3Fsc3m01"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Book First Ride — $110 (opens Stripe in a new tab)"
+              className="mt-6 inline-flex items-center gap-3 bg-primary px-6 py-4 text-xs font-medium uppercase tracking-[0.2em] text-primary-foreground transition-opacity hover:opacity-90"
+            >
+              Book First Ride
+              <ArrowRight className="size-4" aria-hidden="true" />
+            </a>
           </div>
 
           <div id="photo-pricing" className="scroll-mt-24">
@@ -183,6 +205,28 @@ export function Pricing() {
                 <dd className="font-serif text-3xl">+{formatPrice(150)}</dd>
               </div>
             </dl>
+            <div className="mt-6 flex flex-col items-start gap-3">
+              <a
+                href="https://buy.stripe.com/cNieVdaenbRV6GPek6c3m06"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Book a photoshoot with photographer (opens Stripe in a new tab)"
+                className="inline-flex items-center gap-3 bg-primary px-6 py-4 text-xs font-medium uppercase tracking-[0.2em] text-primary-foreground transition-opacity hover:opacity-90"
+              >
+                With Photographer
+                <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
+              </a>
+              <a
+                href="https://buy.stripe.com/14A9ATgCL2hle9hcbYc3m05"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Book a photoshoot without photographer (opens Stripe in a new tab)"
+                className="inline-flex items-center gap-3 border border-foreground/40 px-6 py-4 text-xs font-medium uppercase tracking-[0.2em] transition-colors hover:border-primary hover:text-primary"
+              >
+                Without Photographer
+                <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
+              </a>
+            </div>
           </div>
         </div>
 
@@ -202,7 +246,10 @@ export function Pricing() {
             </p>
           </div>
           <a
-            href="mailto:hello@ellisonhorse.co?subject=Content%20creation%20inquiry"
+            href="https://form.typeform.com/to/gcE3TUD2"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Request a quote (opens in a new tab)"
             className="inline-flex shrink-0 items-center gap-3 bg-primary px-7 py-4 text-xs font-medium uppercase tracking-[0.25em] text-primary-foreground transition-opacity hover:opacity-90"
           >
             Request a Quote

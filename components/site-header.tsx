@@ -40,7 +40,10 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-3">
           <a
-            href="/#book"
+            href="https://form.typeform.com/to/gcE3TUD2"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Book your ride (opens in a new tab)"
             className="hidden bg-primary px-6 py-3 text-xs font-medium uppercase tracking-[0.2em] text-primary-foreground transition-opacity hover:opacity-90 sm:inline-block"
           >
             Book Your Ride
@@ -74,7 +77,10 @@ export function SiteHeader() {
             ))}
             <li className="pt-3">
               <a
-                href="/#book"
+                href="https://form.typeform.com/to/gcE3TUD2"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Book your ride (opens in a new tab)"
                 onClick={() => setOpen(false)}
                 className="block bg-primary px-6 py-3 text-center text-xs font-medium uppercase tracking-[0.2em] text-primary-foreground"
               >
