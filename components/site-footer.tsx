@@ -15,7 +15,10 @@ export function BookingCta() {
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-4">
           <a
-            href="mailto:hello@ellisonhorse.co?subject=Booking%20a%20ride"
+            href="https://form.typeform.com/to/gcE3TUD2"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Book your ride (opens in a new tab)"
             className="inline-flex items-center gap-3 bg-primary px-7 py-4 text-xs font-medium uppercase tracking-[0.25em] text-primary-foreground transition-opacity hover:opacity-90"
           >
             Book Your Ride
